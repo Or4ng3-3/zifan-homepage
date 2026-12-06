@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Zifan Cheng</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #faf8f4;
+      --heading: #24251f;
+      --text: #53534a;
+      --highlight: #f0dfac;
+      --highlight-text: #4a3610;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #191a17;
+        --heading: #f3efe6;
+        --text: #c9c7ba;
+        --highlight: #544522;
+        --highlight-text: #ffe3a4;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-block-size: 100vh;
+      min-block-size: 100svh;
+      display: grid;
+      align-items: center;
+      justify-items: center;
+      padding: clamp(1.5rem, 7vw, 5rem);
+      background: var(--background);
+      color: var(--text);
+      font: 1rem/1.65 system-ui, sans-serif;
+    }
+
+    main {
+      inline-size: min(100%, 49rem);
+    }
+
+    h1 {
+      margin: 0 0 1.75rem;
+      color: var(--heading);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.5rem, 7.5vw, 5.25rem);
+      font-weight: 400;
+      line-height: 1.08;
+      letter-spacing: -0.045em;
+    }
+
+    p {
+      margin: 0;
+      font-size: clamp(1rem, 0.94rem + 0.4vw, 1.1875rem);
+    }
+
+    p + p {
+      margin-block-start: 0.4rem;
+    }
+
+    mark {
+      padding: 0.04em 0.26em;
+      border-radius: 0.18em;
+      background: var(--highlight);
+      color: var(--highlight-text);
+      font-weight: 650;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>I'm Zifan Cheng</h1>
+    <p>ZJU Linguistics &amp; Computer Science</p>
+    <p>Intensive Training Program of innovation and entrepreneurship (<mark>ITP</mark>)</p>
+    <p>Interested in developing RSI AI Agents and exploring model interpretability</p>
+  </main>
+</body>
+</html>
