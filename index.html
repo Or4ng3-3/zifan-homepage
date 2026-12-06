@@ -65,9 +65,23 @@
       margin-block-start: 0.4rem;
     }
 
+    .profile-link {
+      margin-block-start: 1.5rem;
+    }
+
+    a {
+      color: var(--text);
+      text-underline-offset: 0.2em;
+    }
+
+    a:hover,
+    a:focus-visible {
+      color: var(--heading);
+    }
+
     mark {
-      padding: 0.04em 0.26em;
-      border-radius: 0.18em;
+      padding-block: 0.04em;
+      border-radius: 0.1em;
       background: var(--highlight);
       color: var(--highlight-text);
       font-weight: 650;
@@ -78,8 +92,9 @@
   <main>
     <h1>I'm Zifan Cheng</h1>
     <p>ZJU Linguistics &amp; Computer Science</p>
-    <p>Intensive Training Program of innovation and entrepreneurship (<mark>ITP</mark>)</p>
+    <p><mark>I</mark>ntensive <mark>T</mark>raining <mark>P</mark>rogram of innovation and entrepreneurship</p>
     <p>Interested in developing RSI AI Agents and exploring model interpretability</p>
+    <p class="profile-link"><a href="https://github.com/Or4ng3-3">GitHub</a></p>
   </main>
 </body>
 </html>
